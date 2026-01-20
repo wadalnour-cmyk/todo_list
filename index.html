@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قائمة المهام الاحترافية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📋 قائمة المهام</h1>
+
+    <div class="controls">
+      <input type="text" id="taskInput" placeholder="أدخل مهمة جديدة">
+      <button onclick="addTask()">➕ إضافة</button>
+      <input type="text" id="searchInput" placeholder="🔍 ابحث عن مهمة" onkeyup="searchTask()">
+      <button id="darkModeBtn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="bottom-buttons">
+      <button onclick="deleteCompleted()">🧹 حذف المكتملة</button>
+      <button onclick="openModalAll()">🗑️ حذف الكل</button>
+    </div>
+  </div>
+
+  <!-- Modal تأكيد الحذف -->
+  <div id="confirmModal" class="modal">
+    <div class="modal-content">
+      <p>هل أنت متأكد من الحذف؟</p>
+      <button onclick="confirmDelete()">✔️ نعم</button>
+      <button onclick="closeModal()">❌ لا</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
